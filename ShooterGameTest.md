@@ -1,3 +1,5 @@
+//Dont copy in preview mode, copy in code tab pls
+
 // This is the game that I asked Gemini to make before making the final product, this game is very simple and lets me build on the idea on jGrasp and it introduced better graphics through jSwing.
 //Use this as a test, if your computer can run this very smoothly, then it should be able to handle that actual game
 
