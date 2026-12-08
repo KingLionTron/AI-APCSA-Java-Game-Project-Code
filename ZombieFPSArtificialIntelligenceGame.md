@@ -1,3 +1,5 @@
+//Dont copy in preview mode, copy in code tab pls
+
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
